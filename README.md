@@ -12,12 +12,12 @@ The site is hand-coded (not built from a template) and hosted for free on GitHub
 
 ## Features
 
-- Clean, minimal, dark-themed reading experience
+- Clean, minimal, light-themed reading experience
 - Writing index grouped by year
 - Individual post pages with date and reading time
 - About page
 - Responsive layout that works well on mobile
-- Pure HTML and CSS, with no frameworks or build tools
+- Pure HTML, with no frameworks or build tools
 
 ## Tech Stack
 
